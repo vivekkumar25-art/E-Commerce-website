@@ -1,0 +1,50 @@
+body{
+    background-color: rgb(173, 207, 207);
+    margin: auto;
+    align-items: center;
+}
+img{
+    width: 200px;
+    height: 400px;
+}
+.box{
+    background-color: white;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+.himan{
+    background-color: white;
+    width: 200px;
+    height: 500px;
+    border-radius:20px;
+    box-shadow:0px 0px 2px 5px lightcoral ;
+    padding: 20px;
+    margin: 30px;
+
+    
+}
+
+button{
+    background-color: aquamarine;
+    border-radius: 6px;
+    
+}
+.vikky{
+    background-color: white;
+    width: 200px;
+    height: 500px;
+    border-radius:20px;
+    box-shadow:0px 0px 2px 5px lightcoral ;
+    padding: 20px;
+    margin: 30px;
+}
+.maha{
+    background-color: white;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
